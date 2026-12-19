@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Studora",
+    "slug": "Student's world at one place",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#101827"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-notifications",
+      "expo-font"
+    ],
+    "android": {
+      "package": "com.studenthub.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.studenthub.app"
+    }
+  }
+}
